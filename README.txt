@@ -12,7 +12,7 @@ To customize:
 1. Edit invitation.html to customize the invitation details; index.html is the entry screen.
 2. Replace host names, address, ceremony times, lunch details and family closing line as needed.
 3. Replace images/frontphoto.jpeg with your own house-front photo, keeping the filename.
-4. Keep the supplied music file in the music folder with its current filename.
+4. Keep music/housewarming-music.mp3 in the music folder so the player can find it.
 5. The countdown is set for December 5, 2026 at 9 AM local time. Update eventDate in
    invitation.html if the event date or time changes.
 6. Replace the Google Maps link in invitation.html if the map link changes.
@@ -27,8 +27,8 @@ Notes:
 
 
 BACKGROUND MUSIC — INDIAN CLASSICAL
-The invitation uses the supplied MP3 in the music folder. Keep the file there with
-its current filename so the player can find it.
+The invitation uses music/housewarming-music.mp3. Keep this Netlify-safe filename
+so the player can find it.
 
 The invitation attempts playback when it opens; browser autoplay settings may block
 it. Guests can start playback with the floating music-note button. The track loops
